@@ -118,7 +118,7 @@
             e.preventDefault();
             document.querySelector("#sub").value = "Submitting.....";
             let data = new FormData(form);
-            fetch('https://docs.google.com/spreadsheets/d/1WbCVnuAzXYKXv9pqoEmYF-Ff_nKHhyBBkRspx4Wmcmc/edit?gid=0#gid=0',
+            fetch('https://script.google.com/macros/s/AKfycbxSJfvCW_J-sPYc1nFvO5P-yKX_yWfBReJ7TpxivqltPQF370yI2r9bvD3Lks_wxRJo/exec',
                 {method:"Post",
                 body:data
         })
@@ -132,3 +132,4 @@
 </body>
 
 </html>
+
